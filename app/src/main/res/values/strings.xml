@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Gym Planner</string>
+
+    <string name="add_exercise_title">Add Exercise</string>
+    <string name="exercise_name_hint">Exercise name</string>
+    <string name="sets_hint">Sets</string>
+    <string name="reps_hint">Reps</string>
+    <string name="save_exercise">Save exercise</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="invalid_workout">Invalid workout</string>
+    <string name="enter_exercise_name">Please enter the exercise name</string>
+    <string name="exercise_added_success">Exercise added to workout!</string>
+    <string name="exercise_save_error">Error while saving exercise.</string>
+    <string name="api_error">Could not load exercises from API.</string>
+</resources>

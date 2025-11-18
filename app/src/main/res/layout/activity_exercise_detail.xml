@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:background="@color/md_theme_surface">
+
+    <TextView
+        android:id="@+id/tvTituloExercicio"
+        android:text="Supino Reto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="@color/md_theme_onSurface"
+        android:layout_marginBottom="20dp" />
+
+    <TextView
+        android:text="Séries: 4  |  Repetições: 8\nEquipamento: Barra\nDescanso: 60s"
+        android:textSize="16sp"
+        android:textColor="@color/md_theme_onSurface"
+        android:layout_marginBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnIniciar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Iniciar Treino"
+        android:backgroundTint="@color/md_theme_primary"
+        android:textColor="@color/md_theme_onPrimary"
+        android:layout_marginBottom="8dp" />
+
+    <Button
+        android:id="@+id/btnVoltar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Voltar"
+        android:backgroundTint="@color/md_theme_outline"
+        android:textColor="@color/md_theme_onSurface" />
+</LinearLayout>

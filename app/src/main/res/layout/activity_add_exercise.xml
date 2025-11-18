@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111111"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitulo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/add_exercise_title"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@android:color/white"
+            android:layout_marginBottom="16dp" />
+
+        <AutoCompleteTextView
+            android:id="@+id/etNomeExercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/exercise_name_hint"
+            android:textColor="@android:color/white"
+            android:textColorHint="#AAAAAA"
+            android:background="#1E1E1E"
+            android:padding="10dp"
+            android:completionThreshold="0"
+            android:dropDownHeight="300dp"
+            android:dropDownVerticalOffset="8dp"
+            android:popupElevation="8dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etSeries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/sets_hint"
+            android:inputType="number"
+            android:textColor="@android:color/white"
+            android:textColorHint="#AAAAAA"
+            android:background="#1E1E1E"
+            android:padding="10dp"
+            android:layout_marginBottom="16dp" />
+
+        <EditText
+            android:id="@+id/etRepeticoes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/reps_hint"
+            android:inputType="number"
+            android:textColor="@android:color/white"
+            android:textColorHint="#AAAAAA"
+            android:background="#1E1E1E"
+            android:padding="10dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSalvarExercicio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/save_exercise"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#D32F2F"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnCancelar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/cancel"
+            android:textAllCaps="false"
+            android:textColor="@android:color/white"
+            android:backgroundTint="#757575"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>
